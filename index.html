@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Collection | Men's &amp; Boys' Clothing — Pune</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header Section -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-block">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHuBKNQcjyB74l17YUd7DB0I2nIAaERrk6ZOkNzjrXhg&s=10"
+          alt="Royal Collection Logo"
+          class="brand-logo"
+        />
+        <div class="brand-text">
+          <span class="brand-tag">Men's &amp; Boys' Collection</span>
+          <h1 class="brand-name">Royal Collection</h1>
+          <p class="owner-line">Owner: <strong>Nitin Terkar</strong></p>
+        </div>
+      </div>
+
+      <div class="header-contact">
+        <p class="store-address">
+          Royal Collection, Kamaldeep Aangan, Mohan Nagar, Ambegaon Pathar, Dhankawadi, Pune - 411043
+        </p>
+        <div class="contact-actions">
+          <a href="tel:+919763743231" class="btn btn-light" aria-label="Call Royal Collection">
+            📞 Call 9763743231
+          </a>
+          <a
+            href="https://wa.me/919763743231?text=Hello%20Royal%20Collection%2C%20I%20would%20like%20to%20inquire%20about%20products."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-gold"
+            aria-label="WhatsApp Inquiry"
+          >
+            💬 WhatsApp
+          </a>
+          <a
+            href="https://maps.google.com/?q=Royal+Collection+Kamaldeep+Aangan+Mohan+Nagar+Ambegaon+Pathar+Dhankawadi+Pune+411043"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline-gold"
+            title="Open Store Location in Google Maps"
+            aria-label="Open Store Location in Google Maps"
+          >
+            <svg class="icon-map" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+            </svg>
+            <span>Google Maps</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <p class="eyebrow">Dhankawadi, Pune • Black, White &amp; Gold Signature</p>
+        <h2>Refined Menswear &amp; Smart Boys' Wear</h2>
+        <p class="hero-sub">
+          Explore curated styles across categories, shades, badges, sizes, and transparent pricing.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Search & Filter Bar -->
+  <section class="controls-bar">
+    <div class="container controls-inner">
+      <div class="search-box">
+        <input
+          type="search"
+          id="search-input"
+          placeholder="Search by name, ID, color, badge, size, or category..."
+          aria-label="Search products"
+        />
+      </div>
+      <div class="audience-pills" role="group" aria-label="Filter by category">
+        <button type="button" class="pill active" data-filter="All">All</button>
+        <button type="button" class="pill" data-filter="Men">Men</button>
+        <button type="button" class="pill" data-filter="Boys">Boys</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Category-Wise Product Browsing -->
+  <main class="container main-content">
+    <div class="section-heading">
+      <h3>Browse by Category</h3>
+      <p>Tap any category card to filter items, view shades and sizes, and inquire directly on WhatsApp.</p>
+    </div>
+
+    <div class="category-grid" id="category-grid"></div>
+
+    <section class="category-explorer" id="category-explorer" aria-live="polite">
+      <div class="explorer-header">
+        <div>
+          <span class="explorer-badge" id="explorer-badge">Collection</span>
+          <h4 id="explorer-title">Loading...</h4>
+          <p id="explorer-insights"></p>
+        </div>
+        <button type="button" class="btn-clear" id="reset-filters-btn">Reset Filters</button>
+      </div>
+
+      <div class="subcategory-tabs" id="subcategory-tabs" role="tablist" aria-label="Subcategories"></div>
+      <div class="products-grid" id="products-grid"></div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="closing-message">Thank you for shopping with Royal Collection and trusting us!</p>
+      <p class="footer-meta">
+        Royal Collection, Kamaldeep Aangan, Mohan Nagar, Ambegaon Pathar, Dhankawadi, Pune - 411043 • Owner: Nitin Terkar •
+        <a href="tel:+919763743231">9763743231</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
